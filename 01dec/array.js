@@ -112,5 +112,5 @@ const mynumMapFilterReduceval = mynumMapFilterReduce.map((num)=>{
 }).reduce((acc,currVal)=>{
   console.log(`acc ${acc} currval : ${currVal}`)
   return acc + currVal;
-})
+},0)
 console.log(mynumMapFilterReduceval);
